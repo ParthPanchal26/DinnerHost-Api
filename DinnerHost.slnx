@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DinnerHost.Api/DinnerHost.Api.csproj" />
+  <Project Path="DinnerHost.Application/DinnerHost.Application.csproj" />
+  <Project Path="DinnerHost.Contracts/DinnerHost.Contracts.csproj" />
+  <Project Path="DinnerHost.Domain/DinnerHost.Domain.csproj" />
+  <Project Path="DinnerHost.Infrastructure/DinnerHost.Infrastructure.csproj" />
+</Solution>

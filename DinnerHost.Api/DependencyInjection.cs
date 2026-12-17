@@ -6,9 +6,9 @@ namespace DinnerHost.Api;
 public static class DepedencyInjection
 {
 
-    public static IServiceCollection Dependencies(this IServiceCollection services)
+    public static IServiceCollection Dependencies(this IServiceCollection services, IConfiguration configuration)
     {
-        services.ApplicationDependencies().InfrastructureDependencies();
+        services.ApplicationDependencies().InfrastructureDependencies(configuration);
 
         return services;
     }

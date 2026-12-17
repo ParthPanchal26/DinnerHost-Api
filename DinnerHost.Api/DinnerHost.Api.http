@@ -1,11 +1,10 @@
-@DinnerHost.Api_HostAddress = http://localhost:5066
+@host = http://localhost:5066
+POST {{host}}/api/auth/register
+Content-Type: application/json
 
-GET {{DinnerHost.Api_HostAddress}}/openapi/v1.json
-Accept: application/json
-
-###
-
-GET {{DinnerHost.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
+{
+    "firstName": "Parth",
+    "lastname": "Panchal",
+    "email": "parth@gmail.com",
+    "password": "ABCDEFGHIJKLMNOPQSTUVWXYZ"
+}

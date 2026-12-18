@@ -5,5 +5,5 @@ Content-Type: application/json
 
 {
     "email": "parth@gmail.com",
-    "password": "ASDF"
+    "password": "ABCDEFGHIJKLMNOPQSTUVWXYZ"
 }

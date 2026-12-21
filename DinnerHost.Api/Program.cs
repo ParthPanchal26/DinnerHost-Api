@@ -1,11 +1,12 @@
 using DinnerHost.Api;
+using DinnerHost.Api.Filters;
 using DinnerHost.Api.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
 {
     builder.Services.Dependencies(builder.Configuration);
-    builder.Services.AddControllers();
+    builder.Services.AddControllers(options => options.Filters.Add<ErrorHandlingFilterAttribute>());
     builder.Services.AddOpenApi();
 }
 
@@ -19,7 +20,7 @@ if (app.Environment.IsDevelopment())
 app.MapControllers();
 
 {
-    app.UseMiddleware<HarrorHandlingMiddleware>();
+    // app.UseMiddleware<HarrorHandlingMiddleware>();
     app.UseHttpsRedirection();
 }
 
